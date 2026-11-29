@@ -1,0 +1,10 @@
+* {
+    maergin: 0;
+    padding: 0;
+}
+
+#map{
+    width: 100%;  /* ширина */
+    height: 800px; /* высота */
+}
+
