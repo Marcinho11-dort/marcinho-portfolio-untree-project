@@ -96,12 +96,14 @@ and deploy. Rewrites, redirects, the API route and Open Graph images work out of
 
 **Other Node hosts.** `npm run build && npm start` behind any reverse proxy.
 
-**Static hosting.** The site can be exported (`output: "export"`) for hosts without a
-server. In that case remove `src/app/api`, remove `rewrites`, `redirects` and `headers`
-from `next.config.ts`, set `trailingSlash: true` and `images.unoptimized: true`, and
-build with `NEXT_PUBLIC_CONTACT_MODE=static`. The form then validates and gives the
-visitor the message to copy or email. English pages are exported under `/en/`, so
-serve or copy them at the root.
+**GitHub Pages / static hosting.** `npm run build:static` exports a server-less site
+to `out/` (contact form in copy / email mode, English under `/en/`):
+
+```bash
+BASE_PATH=/your-repo SITE_URL=https://you.github.io/your-repo npm run build:static
+```
+
+Publish the contents of `out/` (for GitHub Pages, push them to a `gh-pages` branch).
 
 ## Scripts
 

@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { profile } from "@/content/profile";
 import { en } from "@/content/locales/en";
 
+export const dynamic = "force-static";
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: `${profile.name} — ${en.meta.role}`,

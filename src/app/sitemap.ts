@@ -3,6 +3,8 @@ import { projects } from "@/content/projects";
 import { localePath } from "@/lib/i18n";
 import { siteUrl } from "@/lib/site";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
   const entry = (path: string, priority: number): MetadataRoute.Sitemap[number] => ({

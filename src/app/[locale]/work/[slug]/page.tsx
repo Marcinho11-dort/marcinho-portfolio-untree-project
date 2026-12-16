@@ -5,13 +5,13 @@ import { CaseHeader, FeaturedCase, NextProject, StandardCase } from "@/component
 import { JsonLd } from "@/components/ui/Static";
 import { getDictionary, getNextProject, getProject, isProjectSlug, profile, projects, projectSlugs } from "@/content";
 import { readBlueprintExcerpt } from "@/lib/excerpt";
-import { alternatesFor, isLocale, localePath, ogLocale } from "@/lib/i18n";
+import { alternatesFor, isLocale, localePath, locales, ogLocale } from "@/lib/i18n";
 import { siteUrl } from "@/lib/site";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return projectSlugs.map((slug) => ({ slug }));
+  return locales.flatMap((locale) => projectSlugs.map((slug) => ({ locale, slug })));
 }
 
 type PageParams = { params: Promise<{ locale: string; slug: string }> };

@@ -68,5 +68,5 @@ export const blueprintScreens = ["step-type", "step-features", "brief"] as const
 export const screenSize = { width: 1600, height: 1000 } as const;
 
 export function screenSrc(locale: string, name: (typeof blueprintScreens)[number]): string {
-  return `/work/project-blueprint/${locale}/${name}.webp`;
+  return `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/work/project-blueprint/${locale}/${name}.webp`;
 }
