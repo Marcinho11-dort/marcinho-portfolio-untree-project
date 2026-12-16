@@ -1,0 +1,4 @@
+:HL["/marcinho-portfolio-untree-project/_next/static/chunks/2u0fp494kp4c8.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"XkH8NDYf8I6rbeTwkDBcu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

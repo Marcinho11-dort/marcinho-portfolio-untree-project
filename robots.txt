@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://marcinho11-dort.github.io/marcinho-portfolio-untree-project
+Sitemap: https://marcinho11-dort.github.io/marcinho-portfolio-untree-project/sitemap.xml
